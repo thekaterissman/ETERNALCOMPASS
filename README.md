@@ -1,4 +1,4 @@
-
+​The Eternal Compass
 ​The Eternal Compass is a web-based, interactive experience designed to be a digital manifestation of a guiding philosophy. It is built upon the concept of the Core Lattice, a framework designed with mathematical and metaphysical precision to ensure that every aspect of the world is stable, harmonious, and resonant with the human psyche.
 ​Its philosophy is drawn from a deep understanding of human connection, inspired by ancient Korean precepts of Jeong, Nunchi, and Han.
 ​Core Concepts
@@ -15,5 +15,6 @@
 ​Han is the purpose for creation, addressing collective sorrow with hope and resilience. It is the powerful, transformative force that turns suffering and hardship into a drive for creativity, progress, and a more meaningful future. The interactive element for Han allows one to acknowledge a burden and receive a message of resilience, symbolizing this transformative process.
 ​How to Use
 ​Simply open the index.html file in any modern web browser to experience the Eternal Compass. Interact with the different principles to explore their meanings.
-​This project is a starting point for a deeper exploration of these powerful concepts.# ETERNALCOMPASS
-​From the code and cold precision of the digital world, a new legend is born. We are not just building an application; we are forging a beacon in the digital expanse, an eternal guide for the human spirit.
+​This project is a starting point for a deeper exploration of these powerful concepts.
+​License
+​This project is licensed under the MIT License - see the LICENSE file for details.
